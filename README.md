@@ -1,22 +1,41 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/marcogll/mg_data_storage/refs/heads/main/soul23/logo/soul23_logo.svg" width="110" alt="Time & Attendance Dashboard">
+  <a href="https://soul23.mx">
+    <picture>
+      <source
+        media="(prefers-color-scheme: dark)"
+        srcset="https://raw.githubusercontent.com/marcogll/mg_data_storage/refs/heads/main/soul23/logo/soul23_logo_wh.png">
+      <source
+        media="(prefers-color-scheme: light)"
+        srcset="https://raw.githubusercontent.com/marcogll/mg_data_storage/refs/heads/main/soul23/logo/soul23_logo_blk.png">
+      <img
+        src="https://raw.githubusercontent.com/marcogll/mg_data_storage/refs/heads/main/soul23/logo/soul23_logo_blk.png"
+        width="110"
+        alt="Soul:23">
+    </picture>
+  </a>
 </p>
 
 <h1 align="center">Time & Attendance Dashboard</h1>
 
 <p align="center">
-  Sistema de control de asistencia con generacion de datos sinteticos, motor de analisis avanzado y dashboard visual interactivo.
+  Sistema de control de asistencia con generación de datos sintéticos, motor de análisis avanzado y dashboard visual interactivo.
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-3a3a3a?style=flat-square&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/JavaScript-3a3a3a?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript">
-  <img src="https://img.shields.io/badge/Docker-3a3a3a?style=flat-square&logo=docker&logoColor=white" alt="Docker">
-  <img src="https://img.shields.io/badge/Nginx-3a3a3a?style=flat-square&logo=nginx&logoColor=white" alt="Nginx">
-  <img src="https://img.shields.io/badge/HTML5-3a3a3a?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/Python-3a3a3a?style=flat-square&logo=python&logoColor=white">
+  <img src="https://img.shields.io/badge/JavaScript-3a3a3a?style=flat-square&logo=javascript&logoColor=white">
+  <img src="https://img.shields.io/badge/Docker-3a3a3a?style=flat-square&logo=docker&logoColor=white">
+  <img src="https://img.shields.io/badge/Nginx-3a3a3a?style=flat-square&logo=nginx&logoColor=white">
+  <img src="https://img.shields.io/badge/HTML5-3a3a3a?style=flat-square&logo=html5&logoColor=white">
 </p>
 
 ---
+
+## Description
+
+Sistema de control de asistencia basado en checadores NFC que genera datos realistas de 15 empleados distribuidos en 3 sucursales (Saltillo, Ramos Arizpe, Monterrey) con diferentes perfiles comportamentales (arquetipos), turnos rotativos y eventos de asistencia variados.
+
+Incluye un dashboard analítico completo construido con Tabler: KPIs, tendencias, rankings de empleados, comparativas por sucursal y análisis de motivos de incidencias, con soporte para temas Dark/Light y diseño responsive.
 
 ## Descripcion
 
