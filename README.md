@@ -17,6 +17,9 @@
 
 <h1 align="center">Time & Attendance Dashboard</h1>
 
+
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 <p align="center">
   Sistema de control de asistencia con generación de datos sintéticos, motor de análisis avanzado y dashboard visual interactivo.
 </p>
